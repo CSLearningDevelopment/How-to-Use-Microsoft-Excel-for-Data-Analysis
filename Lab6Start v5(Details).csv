@@ -1,0 +1,149 @@
+Year,2016,,,
+Country,Australia,,,
+,,,,
+Row Labels,Sum of Order Quantity,Sum of Revenue,Sum of Profit,Sum of Margin
+Accessories,56462,745100,411877,55.28%
+Bike Racks,221,22015,12070,54.83%
+Hitch Rack - 4-Bike,221,22015,12070,54.83%
+Bike Stands,144,19326,10830,56.04%
+All-Purpose Bike Stand,144,19326,10830,56.04%
+Bottles and Cages,14038,75314,41265,54.79%
+Mountain Bottle Cage,1368,11253,5781,51.37%
+Road Bottle Cage,3237,24110,14399,59.72%
+Water Bottle - 30 oz.,9433,39951,21085,52.78%
+Cleaners,2052,13802,7646,55.40%
+Bike Wash - Dissolver,2052,13802,7646,55.40%
+Fenders,2522,46352,26176,56.47%
+Fender Set - Mountain,2522,46352,26176,56.47%
+Helmets,9460,277482,154502,55.68%
+"Sport-100 Helmet, Black",3553,104558,58369,55.82%
+"Sport-100 Helmet, Blue",2838,83551,46657,55.84%
+"Sport-100 Helmet, Red",3069,89373,49476,55.36%
+Hydration Packs,1196,55097,29981,54.41%
+Hydration Pack - 70 oz.,1196,55097,29981,54.41%
+Tires and Tubes,26829,235712,129407,54.90%
+HL Mountain Tire,1251,36305,20042,55.20%
+HL Road Tire,872,24068,13604,56.52%
+LL Mountain Tire,853,17710,10033,56.65%
+LL Road Tire,1445,24580,13020,52.97%
+ML Mountain Tire,1196,29394,16238,55.24%
+ML Road Tire,2145,44978,25673,57.08%
+Mountain Tire Tube,4493,19063,10077,52.86%
+Patch Kit/8 Patches,9351,15710,6359,40.48%
+Road Tire Tube,2793,9456,6663,70.46%
+Touring Tire,210,5139,2829,55.05%
+Touring Tire Tube,2220,9309,4869,52.30%
+Bikes,1497,2482043,702515,28.30%
+Mountain Bikes,362,679575,232118,34.16%
+"Mountain-100 Black, 38",14,39251,12679,32.30%
+"Mountain-100 Black, 42",11,32030,11152,34.82%
+"Mountain-100 Black, 44",4,11745,4153,35.36%
+"Mountain-100 Black, 48",10,27945,8965,32.08%
+"Mountain-100 Silver, 38",7,20502,7118,34.72%
+"Mountain-100 Silver, 42",3,8058,2322,28.82%
+"Mountain-100 Silver, 44",24,68102,22214,32.62%
+"Mountain-100 Silver, 48",7,20706,7322,35.36%
+"Mountain-200 Black, 38",51,98895,35043,35.43%
+"Mountain-200 Black, 42",45,85286,28946,33.94%
+"Mountain-200 Black, 46",38,72801,25225,34.65%
+"Mountain-200 Silver, 38",38,72151,24043,33.32%
+"Mountain-200 Silver, 42",14,27351,9627,35.20%
+"Mountain-200 Silver, 46",27,52152,17970,34.46%
+"Mountain-400-W Silver, 38",8,5283,1923,36.40%
+"Mountain-400-W Silver, 40",9,5899,2119,35.92%
+"Mountain-400-W Silver, 42",19,12673,4693,37.03%
+"Mountain-400-W Silver, 46",18,11476,3916,34.12%
+"Mountain-500 Black, 40",1,427,132,30.91%
+"Mountain-500 Black, 44",2,940,350,37.23%
+"Mountain-500 Silver, 42",7,3443,1287,37.38%
+"Mountain-500 Silver, 52",5,2459,919,37.37%
+Road Bikes,818,1395135,365093,26.17%
+"Road-150 Red, 44",41,120478,31467,26.12%
+"Road-150 Red, 48",46,135505,35639,26.30%
+"Road-150 Red, 52",58,176405,50487,28.62%
+"Road-150 Red, 56",46,134719,34853,25.87%
+"Road-150 Red, 62",52,158477,45585,28.76%
+"Road-250 Black, 44",9,18468,4473,24.22%
+"Road-250 Black, 48",30,63390,16740,26.41%
+"Road-250 Black, 52",13,25651,5436,21.19%
+"Road-250 Black, 58",23,48343,12578,26.02%
+"Road-250 Red, 44",13,27432,7685,28.01%
+"Road-250 Red, 48",62,126394,32216,25.49%
+"Road-250 Red, 52",3,6034,1477,24.48%
+"Road-250 Red, 58",33,67715,16400,24.22%
+"Road-350-W Yellow, 40",21,30383,7640,25.15%
+"Road-350-W Yellow, 42",5,6804,1389,20.41%
+"Road-350-W Yellow, 44",3,4440,1191,26.82%
+"Road-350-W Yellow, 48",7,10037,2456,24.47%
+"Road-550-W Yellow, 38",13,12117,2848,23.50%
+"Road-550-W Yellow, 40",35,32502,7547,23.22%
+"Road-550-W Yellow, 42",10,9151,2021,22.09%
+"Road-550-W Yellow, 44",17,15824,3703,23.40%
+"Road-550-W Yellow, 48",20,18914,4654,24.61%
+"Road-650 Black, 44",28,18790,5154,27.43%
+"Road-650 Black, 48",9,6130,1747,28.50%
+"Road-650 Black, 52",26,16914,4252,25.14%
+"Road-650 Black, 58",6,3713,791,21.30%
+"Road-650 Black, 60",9,5615,1232,21.94%
+"Road-650 Black, 62",3,2004,543,27.10%
+"Road-650 Red, 44",14,8765,1947,22.21%
+"Road-650 Red, 48",17,11181,2902,25.95%
+"Road-650 Red, 52",2,1284,310,24.14%
+"Road-650 Red, 58",7,4698,1289,27.44%
+"Road-650 Red, 60",10,6211,1341,21.59%
+"Road-650 Red, 62",13,8621,2290,26.56%
+"Road-750 Black, 44",50,22757,5557,24.42%
+"Road-750 Black, 48",37,17010,4282,25.17%
+"Road-750 Black, 52",19,8715,2179,25.00%
+"Road-750 Black, 58",8,3544,792,22.35%
+Touring Bikes,317,407333,105304,25.85%
+"Touring-1000 Blue, 46",19,38098,9940,26.09%
+"Touring-1000 Blue, 50",10,19381,4561,23.53%
+"Touring-1000 Blue, 54",13,25627,6361,24.82%
+"Touring-1000 Blue, 60",1,2003,521,26.01%
+"Touring-1000 Yellow, 46",34,66679,16291,24.43%
+"Touring-1000 Yellow, 50",22,44270,11666,26.35%
+"Touring-1000 Yellow, 54",13,26510,7244,27.33%
+"Touring-1000 Yellow, 60",26,52828,14296,27.06%
+"Touring-2000 Blue, 46",14,14240,3670,25.77%
+"Touring-2000 Blue, 50",20,20814,5714,27.45%
+"Touring-2000 Blue, 54",8,7777,1737,22.34%
+"Touring-2000 Blue, 60",9,9222,2427,26.32%
+"Touring-3000 Blue, 44",18,11422,3124,27.35%
+"Touring-3000 Blue, 50",6,3650,884,24.22%
+"Touring-3000 Blue, 54",12,7673,2141,27.90%
+"Touring-3000 Blue, 58",7,4378,1151,26.29%
+"Touring-3000 Blue, 62",11,6626,1555,23.47%
+"Touring-3000 Yellow, 44",24,14893,3829,25.71%
+"Touring-3000 Yellow, 50",13,8185,2192,26.78%
+"Touring-3000 Yellow, 54",18,11176,2878,25.75%
+"Touring-3000 Yellow, 58",17,10612,2775,26.15%
+"Touring-3000 Yellow, 62",2,1269,347,27.34%
+Clothing,12960,364840,97442,26.71%
+Caps,3743,28349,2148,7.58%
+AWC Logo Cap,3743,28349,2148,7.58%
+Gloves,2238,45198,25056,55.44%
+"Half-Finger Gloves, L",676,13738,7654,55.71%
+"Half-Finger Gloves, M",653,13176,7299,55.40%
+"Half-Finger Gloves, S",909,18284,10103,55.26%
+Jerseys,4353,192735,15225,7.90%
+"Long-Sleeve Logo Jersey, L",287,11766,860,7.31%
+"Long-Sleeve Logo Jersey, M",362,15667,1911,12.20%
+"Long-Sleeve Logo Jersey, S",208,8800,896,10.18%
+"Long-Sleeve Logo Jersey, XL",472,19737,1801,9.12%
+"Short-Sleeve Classic Jersey, L",608,27858,2322,8.34%
+"Short-Sleeve Classic Jersey, M",822,36749,2225,6.05%
+"Short-Sleeve Classic Jersey, S",793,35946,2640,7.34%
+"Short-Sleeve Classic Jersey, XL",801,36212,2570,7.10%
+Shorts,813,47562,26424,55.56%
+"Women's Mountain Shorts, L",305,17827,9897,55.52%
+"Women's Mountain Shorts, M",223,12965,7167,55.28%
+"Women's Mountain Shorts, S",285,16770,9360,55.81%
+Socks,1005,7604,4589,60.35%
+"Racing Socks, L",389,2971,1804,60.72%
+"Racing Socks, M",616,4633,2785,60.11%
+Vests,808,43392,24000,55.31%
+"Classic Vest, L",267,14415,8007,55.55%
+"Classic Vest, M",278,14938,8266,55.34%
+"Classic Vest, S",263,14039,7727,55.04%
+Grand Total,70919,3591983,1211834,33.74%
